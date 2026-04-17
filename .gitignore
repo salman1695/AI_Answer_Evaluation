@@ -1,0 +1,11 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+.env
+.DS_Store
+__pycache__/
+venv/
+.mongodb-binaries/
+uploads/
+clients/dist/
+test-results/

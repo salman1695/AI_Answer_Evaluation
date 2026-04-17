@@ -1,0 +1,20 @@
+{
+  "name": "ai-answer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:server": "cd server && set \"USE_IN_MEMORY_DB=true\" && npm run dev",
+    "start:client": "cd client && npm run dev",
+    "start:ai": "cd ai-service && venv\\Scripts\\activate && uvicorn main:app --reload --port 8000",
+    "start:all": "concurrently \"npm run start:server\" \"npm run start:client\"",
+    "start:full": "concurrently \"npm run start:server\" \"npm run start:client\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
